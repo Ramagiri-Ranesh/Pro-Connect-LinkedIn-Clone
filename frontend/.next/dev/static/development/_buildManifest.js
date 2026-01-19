@@ -1,10 +1,4 @@
 self.__BUILD_MANIFEST = {
-  "/": [
-    "static/chunks/pages/index.js"
-  ],
-  "/_error": [
-    "static/chunks/pages/_error.js"
-  ],
   "/dashboard": [
     "static/chunks/pages/dashboard.js"
   ],
@@ -14,14 +8,8 @@ self.__BUILD_MANIFEST = {
   "/login": [
     "static/chunks/pages/login.js"
   ],
-  "/my_connections": [
-    "static/chunks/pages/my_connections.js"
-  ],
   "/profile": [
     "static/chunks/pages/profile.js"
-  ],
-  "/view_profile/[username]": [
-    "static/chunks/pages/view_profile/[username].js"
   ],
   "__rewrites": {
     "afterFiles": [],
