@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/ramagiriranesh/Sigma_new/Library%20Projects/Linkedin_Clone/frontend/src/pages/view_profile/%5Busername%5D.jsx"],"sourcesContent":["import { clientServer } from \"@/config\";\nimport React from \"react\";\n\nexport default function ViewProfile({ userProfile }) {\n  return <div>{userProfile.userId.name}</div>;\n}\n\nexport async function getServerSideProps(context) {\n  const request = await clientServer.get(\n    \"/user/get_profile_based_on_username\",\n    {\n      params: {\n        username: context.query.username,\n      },\n    }\n  );\n\n  const response = await request.data;\n  console.log(response);\n\n  return { props: { userProfile: request.data.profile } };\n}\n"],"names":[],"mappings":";;;;;;;AAAA;AACA;;;;AAEe,SAAS,YAAY,EAAE,WAAW,EAAE;IACjD,qBAAO,qKAAC;kBAAK,YAAY,MAAM,CAAC,IAAI;;;;;;AACtC;AAEO,eAAe,mBAAmB,OAAO;IAC9C,MAAM,UAAU,MAAM,gIAAY,CAAC,GAAG,CACpC,uCACA;QACE,QAAQ;YACN,UAAU,QAAQ,KAAK,CAAC,QAAQ;QAClC;IACF;IAGF,MAAM,WAAW,MAAM,QAAQ,IAAI;IACnC,QAAQ,GAAG,CAAC;IAEZ,OAAO;QAAE,OAAO;YAAE,aAAa,QAAQ,IAAI,CAAC,OAAO;QAAC;IAAE;AACxD"}}]
+}

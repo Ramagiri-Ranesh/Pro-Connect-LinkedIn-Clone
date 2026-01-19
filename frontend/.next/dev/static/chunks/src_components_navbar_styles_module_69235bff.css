@@ -1,0 +1,28 @@
+/* [project]/src/components/navbar/styles.module.css [client] (css) */
+.styles-module__jTJ9Xq__container {
+  padding: 1.2rem;
+}
+
+.styles-module__jTJ9Xq__navBar {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+.styles-module__jTJ9Xq__navBarOptionContainer {
+  display: flex;
+}
+
+.styles-module__jTJ9Xq__buttonJoin {
+  color: #fff;
+  cursor: pointer;
+  background: #cd8987;
+  border-bottom: 10px;
+  border-radius: .4rem;
+  padding-block: .6rem;
+  padding-inline: 1.2rem;
+  font-size: .7rem;
+  font-weight: bold;
+}
+
+/*# sourceMappingURL=src_components_navbar_styles_module_69235bff.css.map*/

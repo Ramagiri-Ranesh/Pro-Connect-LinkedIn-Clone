@@ -1,0 +1,241 @@
+.container {
+  padding: 1.3rem;
+  background: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.backdropContainer {
+  width: 100%;
+  height: 30vh;
+  background: url("https://plus.unsplash.com/premium_photo-1768065502688-f4878f8e6a73?q=80&w=3132&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  border-radius: 20px;
+}
+
+.backdrop {
+  width: 10em;
+  height: 10em;
+  object-fit: cover;
+  border-radius: 50%;
+  position: absolute;
+  bottom: -30%;
+  left: 8%;
+  text-align: center;
+}
+
+.profileContainer_details {
+  padding-top: 6.6rem;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  gap: 1.4rem;
+}
+
+.cardProfile_container {
+  display: flex;
+}
+
+.cardProfile_container > img {
+  width: 3.4rem;
+  height: auto;
+  height: 3.4rem;
+  object-fit: cover;
+}
+
+.connectBtn {
+  padding-inline: 0.8rem;
+  padding-block: 0.3rem;
+  background: rgba(3, 93, 183, 0.905);
+  outline: none;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.connectedButton {
+  padding-inline: 0.8rem;
+  padding-block: 0.3rem;
+  /* background: rgba(3, 93, 183, 0.905); */
+  outline: none;
+  border: 1px solid rgb(3, 160, 233);
+  color: rgba(3, 160, 233, 0.8);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.workHistoryContainer {
+  display: flex;
+  gap: 1.4rem;
+  padding-top: 1.4rem;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.workHistoryCard > .workHistoryCardPara {
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.workHistoryCard {
+  min-width: fit-content;
+  padding-inline: 2.5rem;
+  padding-block: 1rem;
+  border-radius: 10px;
+  box-shadow: 10px 10px 15px rgb(173, 173, 173);
+}
+
+.backdrop_overlay {
+  width: 10em;
+  height: 10em;
+  object-fit: cover;
+  border-radius: 50%;
+  position: absolute;
+  bottom: -30%;
+  left: 8%;
+  text-align: center;
+  z-index: 4;
+  cursor: pointer;
+  transition: all 0.4s;
+  color: white;
+  opacity: 0.0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.backdrop_overlay:hover {
+  background: black;
+  opacity: 0.8;
+}
+
+
+.profileContainer_details input{
+    outline: none;
+    border: none;
+    padding-inline: 10px;
+    padding-block: 9px;
+    width: fit-content;
+}
+
+.nameEdit{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.connectBtn{
+    padding-inline: 0.8rem;
+    padding-block: 0.3rem;
+    background: rgba(3, 93, 183, 0.905);
+    outline: none;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.profileContainer_details textarea{
+    border: none;
+    outline: none;
+    padding-inline: 10px;
+    padding-block: 9px;
+    font-family :'Courier New', Courier, monospace;
+    font-size: 1.1rem;
+}
+
+.addWorkBtn{
+    outline: none;
+    border: 1px dotted silver;
+    border-radius: 10px;
+    padding-inline: 1.3rem;
+    background: white;
+    padding-block: 0.5rem;
+    cursor: pointer;
+}
+
+
+
+.commentsContainer{
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: 5;
+    background: rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.allCommentsContainer{
+    width: 40vw;
+    height: fit-content;
+    background: white;
+    border-radius: 10px;
+    position: relative;
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.postCommentContainer{
+    position: absolute;
+    bottom: 1.2rem;
+    left: 1.2rem;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.postCommentContainer > input{
+    flex: 0.9;
+    padding-inline: 1.5rem;
+    padding-block: 1.2rem;
+    border: none;
+    outline: none;
+    background-color: rgb(228, 228, 228);
+    border-radius: 10px;
+}
+
+.postCommentContainer > input:focus{
+    border: 1px solid silver;
+}
+
+.postCommentContainer_commentBtn{
+    flex: 0.1;
+    width: fit-content;
+    padding: 1.2rem;
+    background: #00488b;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+
+.inputField{
+    padding-inline: 1.3rem;
+    padding-block: 0.8rem;
+    outline: none;
+    border-radius: 10px;
+    border: 1px solid silver;
+    width: 100%;
+}

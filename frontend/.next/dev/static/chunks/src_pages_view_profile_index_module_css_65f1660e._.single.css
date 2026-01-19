@@ -1,0 +1,104 @@
+/* [project]/src/pages/view_profile/index.module.css [client] (css) */
+.index-module__wh4uvW__container {
+  background: #fff;
+  flex-direction: column;
+  gap: 1.2rem;
+  padding: 1.3rem;
+  display: flex;
+}
+
+.index-module__wh4uvW__backdropContainer {
+  background: url("https://plus.unsplash.com/premium_photo-1768065502688-f4878f8e6a73?q=80&w=3132&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") 0 0 / cover no-repeat;
+  border-radius: 20px;
+  width: 100%;
+  height: 30vh;
+  position: relative;
+}
+
+.index-module__wh4uvW__backdrop {
+  object-fit: cover;
+  text-align: center;
+  border-radius: 50%;
+  width: 10em;
+  height: 10em;
+  position: absolute;
+  bottom: -30%;
+  left: 8%;
+}
+
+.index-module__wh4uvW__profileContainer_details {
+  padding-top: 6.6rem;
+}
+
+.index-module__wh4uvW__card {
+  align-items: center;
+  gap: 1.4rem;
+  display: flex;
+}
+
+.index-module__wh4uvW__cardProfile_container {
+  display: flex;
+}
+
+.index-module__wh4uvW__cardProfile_container > img {
+  object-fit: cover;
+  width: 3.4rem;
+  height: 3.4rem;
+}
+
+.index-module__wh4uvW__connectBtn {
+  color: #fff;
+  cursor: pointer;
+  background: #035db7e7;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  padding-block: .3rem;
+  padding-inline: .8rem;
+}
+
+.index-module__wh4uvW__connectedButton {
+  color: #03a0e9cc;
+  cursor: pointer;
+  border: 1px solid #03a0e9;
+  border-radius: 10px;
+  outline: none;
+  padding-block: .3rem;
+  padding-inline: .8rem;
+}
+
+.index-module__wh4uvW__workHistoryContainer {
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  width: 100%;
+  padding-top: 1.4rem;
+  display: flex;
+}
+
+.index-module__wh4uvW__workHistoryCard > .index-module__wh4uvW__workHistoryCardPara {
+  align-items: center;
+  gap: .8rem;
+  font-weight: bold;
+  display: flex;
+}
+
+.index-module__wh4uvW__workHistoryCard {
+  border-radius: 10px;
+  min-width: fit-content;
+  padding-block: 1rem;
+  padding-inline: 2.5rem;
+  box-shadow: 10px 10px 15px #adadad;
+}
+
+.index-module__wh4uvW__profileContainer_details_flex {
+  gap: .7rem;
+  display: flex;
+}
+
+@media only screen and (max-width: 600px) {
+  .index-module__wh4uvW__profileContainer_details_flex {
+    flex-direction: column;
+  }
+}
+
+/*# sourceMappingURL=src_pages_view_profile_index_module_css_65f1660e._.single.css.map*/

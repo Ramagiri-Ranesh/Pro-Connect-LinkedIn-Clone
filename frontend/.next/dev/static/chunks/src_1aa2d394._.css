@@ -1,0 +1,100 @@
+/* [project]/src/styles/Home.module.css [client] (css) */
+.Home-module__Ho9lYW__container {
+  padding: 1.2rem;
+  font-family: Poppins, sans-serif;
+}
+
+.Home-module__Ho9lYW__mainContainer {
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  height: 80vh;
+  padding-inline: 2rem;
+  display: flex;
+}
+
+.Home-module__Ho9lYW__mainContainer_left, .Home-module__Ho9lYW__mainContainer_right {
+  flex: .5;
+}
+
+.Home-module__Ho9lYW__mainContainer_right img {
+  border-radius: 50%;
+  width: 70%;
+  height: 60%;
+}
+
+.Home-module__Ho9lYW__mainContainer_left > p:first-child {
+  -webkit-text-fill-color: transparent;
+  background: linear-gradient(45deg, #000, #b2b2b2);
+  -webkit-background-clip: text;
+  background-clip: text;
+  font-size: 2.9rem;
+  font-weight: bold;
+}
+
+.Home-module__Ho9lYW__mainContainer_left > p:nth-child(2) {
+  color: #4d4d4d;
+  font-size: 1.7rem;
+}
+
+.Home-module__Ho9lYW__mainContainer_left > div.Home-module__Ho9lYW__buttonJoin p {
+  cursor: pointer;
+  color: #fff;
+  background: #c52cd0;
+  border-radius: 20px;
+  width: fit-content;
+  margin-top: .8rem;
+  padding-block: .6rem;
+  padding-inline: 1.2rem;
+  font-size: 1.4rem;
+  transition: all .2s;
+}
+
+@media only screen and (max-width: 600px) {
+  .Home-module__Ho9lYW__mainContainer {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .Home-module__Ho9lYW__mainContainer_left {
+    flex: 1;
+    padding-top: 1.5rem;
+  }
+
+  .Home-module__Ho9lYW__mainContainer_right {
+    flex: 1;
+  }
+
+  .Home-module__Ho9lYW__mainContainer_right img {
+    width: 100%;
+  }
+}
+
+/* [project]/src/components/navbar/styles.module.css [client] (css) */
+.styles-module__jTJ9Xq__container {
+  padding: 1.2rem;
+}
+
+.styles-module__jTJ9Xq__navBar {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+.styles-module__jTJ9Xq__navBarOptionContainer {
+  display: flex;
+}
+
+.styles-module__jTJ9Xq__buttonJoin {
+  color: #fff;
+  cursor: pointer;
+  background: #cd8987;
+  border-bottom: 10px;
+  border-radius: .4rem;
+  padding-block: .6rem;
+  padding-inline: 1.2rem;
+  font-size: .7rem;
+  font-weight: bold;
+}
+
+/*# sourceMappingURL=src_1aa2d394._.css.map*/

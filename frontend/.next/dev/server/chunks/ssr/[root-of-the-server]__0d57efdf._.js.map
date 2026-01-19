@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 9, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/styles/Home.module.css [ssr] (css module)"],"sourcesContent":["__turbopack_context__.v({\n});\n"],"names":[],"mappings":"AAAA;AACA"}},
+    {"offset": {"line": 15, "column": 0}, "map": {"version":3,"sources":["file:///Users/ramagiriranesh/Sigma_new/Library%20Projects/Linkedin_Clone/frontend/src/pages/index.jsx"],"sourcesContent":["import Head from \"next/head\";\nimport Image from \"next/image\";\nimport { Geist, Geist_Mono } from \"next/font/google\";\nimport styles from \"@/styles/Home.module.css\";\n\n\nexport default function Home() {\n  return <>\n    <div className=\"container\">\n      <div className=\"mainContainer\">\n        <div className=\"mainContainer_left\">\n          <p>Connect friends without exaggeration</p>\n          <p>A True social media platform, with stories no bluff !</p>\n        </div>\n        <div className=\"mainContainer_right\">\n          <img src=\"images/people-socializing-online-paltforms-illustration_774564-257.jpg\" alt=\"Image\" />\n        </div>\n      </div>\n    </div>\n  </>;\n}\n"],"names":[],"mappings":";;;;;AAAA;AACA;AAEA;;;;;AAGe,SAAS;IACtB,qBAAO;kBACL,cAAA,qKAAC;YAAI,WAAU;sBACb,cAAA,qKAAC;gBAAI,WAAU;;kCACb,qKAAC;wBAAI,WAAU;;0CACb,qKAAC;0CAAE;;;;;;0CACH,qKAAC;0CAAE;;;;;;;;;;;;kCAEL,qKAAC;wBAAI,WAAU;kCACb,cAAA,qKAAC;4BAAI,KAAI;4BAAyE,KAAI;;;;;;;;;;;;;;;;;;;;;;;AAKhG"}}]
+}

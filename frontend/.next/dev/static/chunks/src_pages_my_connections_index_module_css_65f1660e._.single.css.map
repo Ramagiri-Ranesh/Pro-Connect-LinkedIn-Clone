@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/pages/my_connections/index.module.css"],"sourcesContent":[".userCard{\n    display: flex;\n    width: 100%;\n    gap: 1.2rem;\n    padding: 1.3rem;\n    align-items: center;\n    box-shadow: 10px 10px 10px 0px rgba(0, 0, 0, 0.1);\n    cursor: pointer;\n}\n\n\n.profilePicture > img{\n    width: 6.5rem;\n    border-radius: 50%;\n}\n\n.myConnections {\n    display: flex;\n    width: 100%;\n    justify-content: space-around;\n    padding-bottom: 1.5rem;\n    cursor: pointer;\n}\n\n.connectedButton{\n    padding-inline: 0.8rem;\n    padding-block: 0.3rem;\n    /* background: rgba(3, 93, 183, 0.905); */\n    outline: none;\n    border: 1px solid rgb(3, 160, 233);;\n    color: rgba(3, 160, 233, 0.8);\n    border-radius: 10px;\n    cursor: pointer;\n}"],"names":[],"mappings":"AAAA;;;;;;;;;;AAWA;;;;;AAKA;;;;;;;;AAQA"}}]
+}

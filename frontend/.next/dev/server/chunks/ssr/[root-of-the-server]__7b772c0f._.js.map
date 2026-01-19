@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/ramagiriranesh/Sigma_new/Library%20Projects/Linkedin_Clone/frontend/src/layouts/UserLayout.jsx"],"sourcesContent":["export default function UserLayout({ children }) {\n  return (\n    <>\n\n      <main>{children}</main>\n\n\n    </>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS,WAAW,EAAE,QAAQ,EAAE;IAC7C,qBACE;kBAEE,cAAA,qKAAC;sBAAM;;;;;;;AAKb"}},
+    {"offset": {"line": 25, "column": 0}, "map": {"version":3,"sources":["file:///Users/ramagiriranesh/Sigma_new/Library%20Projects/Linkedin_Clone/frontend/src/pages/login/index.jsx"],"sourcesContent":["import UserLayout from \"@/layouts/UserLayout\";\nimport React from 'react'\n\nexport default function LoginComponent() {\n  return (\n    <UserLayout>\n      <div>LoginComponent</div>\n    </UserLayout>\n    \n  )\n}\n"],"names":[],"mappings":";;;;;AAAA;AACA;;;;AAEe,SAAS;IACtB,qBACE,qKAAC,iIAAU;kBACT,cAAA,qKAAC;sBAAI;;;;;;;;;;;AAIX"}}]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///Users/ramagiriranesh/Sigma_new/Library%20Projects/Linkedin_Clone/frontend/src/styles/Home.module.css"],"sourcesContent":[".container {\n    font-family: \"Poppins\", sans-serif;\n    padding: 1.2rem;\n}\n\n\n.mainContainer {\n    display: flex;\n    justify-content: center;\n    align-items: center;\n    gap: 4rem;\n    padding-inline: 2rem;\n    height: 80vh;\n}\n\n.mainContainer_left{\n    flex: 0.5;\n}\n\n.mainContainer_right{\n    flex: 0.5;\n}\n\n.mainContainer_right img{\n    width: 70%;\n    height: 60%;\n}\n\n.mainContainer_left > p:nth-child(1){\n    font-size: 2.9rem;\n    background: linear-gradient(45deg, #000, #b2b2b2);\n    background-clip: text;\n    -webkit-text-fill-color: transparent;\n    font-weight: bold;\n}\n\n\n\n.mainContainer_left > p:nth-child(2){\n    color: #4d4d4d;\n    font-size: 1.7rem;\n}\n\n.mainContainer_left > div.buttonJoin p{\n    width: fit-content;\n    cursor: pointer;\n    transition: all 0.2s;\n    margin-top: 0.8rem;\n    font-size: 1.4rem;\n    background: rgb(197, 44, 208);\n    color: white;\n    padding-inline: 1.2rem;\n    padding-block: 0.6rem;\n    border-radius: 20px;\n}"],"names":[],"mappings":"AAAA;;;;;AAMA;;;;;;;;;AASA;;;;AAQA;;;;;AAKA;;;;;;;;;AAUA;;;;;AAKA"}}]
+}

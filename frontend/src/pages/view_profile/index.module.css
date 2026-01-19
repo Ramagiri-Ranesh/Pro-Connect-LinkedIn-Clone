@@ -1,0 +1,108 @@
+.container{
+    padding: 1.3rem;
+    background: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.backdropContainer{
+    width: 100%;
+    height: 30vh;
+    background: url("https://plus.unsplash.com/premium_photo-1768065502688-f4878f8e6a73?q=80&w=3132&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    border-radius: 20px;
+}
+
+.backdrop{
+    width: 10em;
+    height: 10em;
+    object-fit: cover;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -30%;
+    left: 8%;
+    text-align: center;
+}
+
+
+.profileContainer_details{
+    padding-top: 6.6rem;
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    gap: 1.4rem;
+}
+
+.cardProfile_container{
+    display: flex;
+}
+
+.cardProfile_container > img{
+    width: 3.4rem;
+    height: auto;
+    height: 3.4rem;
+    object-fit: cover;
+}
+
+.connectBtn{
+    padding-inline: 0.8rem;
+    padding-block: 0.3rem;
+    background: rgba(3, 93, 183, 0.905);
+    outline: none;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.connectedButton{
+    padding-inline: 0.8rem;
+    padding-block: 0.3rem;
+    /* background: rgba(3, 93, 183, 0.905); */
+    outline: none;
+    border: 1px solid rgb(3, 160, 233);;
+    color: rgba(3, 160, 233, 0.8);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+.workHistoryContainer{
+    display: flex;
+    gap: 1.4rem;
+    padding-top: 1.4rem;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.workHistoryCard > .workHistoryCardPara{
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.workHistoryCard{
+    min-width: fit-content;
+    padding-inline: 2.5rem;
+    padding-block: 1rem;
+    border-radius: 10px;
+    box-shadow: 10px 10px 15px rgb(173, 173, 173);
+}
+
+.profileContainer_details_flex{
+    display: flex;
+    gap: 0.7rem;
+}
+
+@media only screen and (max-width : 600px) {
+    .profileContainer_details_flex{
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,25 @@
+.container{
+    padding: 1.2rem;
+}
+
+.navBar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navBarOptionContainer{
+    display: flex;
+}
+
+.buttonJoin {
+    background: #cd8987;
+    border-bottom: 10px;
+    border-radius: 0.4rem;
+    padding-block: 0.6rem;
+    padding-inline: 1.2rem;
+    color: white;
+    font-size: 0.7rem;
+    cursor: pointer;
+    font-weight: bold;
+}

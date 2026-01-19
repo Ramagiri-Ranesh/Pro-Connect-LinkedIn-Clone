@@ -1,0 +1,42 @@
+/* [project]/src/layouts/dashboardLayout/index.module.css [client] (css) */
+.index-module__VOMjFa__home_container {
+  display: flex;
+}
+
+.index-module__VOMjFa__home_container > div:nth-child(odd) {
+  flex: .2;
+}
+
+.index-module__VOMjFa__home_container > div:nth-child(2n) {
+  flex: .6;
+}
+
+.index-module__VOMjFa__home_container_left {
+  flex-direction: column;
+  align-items: start;
+  gap: 1.2rem;
+  display: flex;
+}
+
+.index-module__VOMjFa__sideBarOptions {
+  cursor: pointer;
+  align-items: center;
+  gap: 1.3rem;
+  margin: 0 auto;
+  padding: 4px 15px;
+  font-size: 1.3rem;
+  transition: all .2s;
+  display: flex;
+}
+
+.index-module__VOMjFa__sideBarOptions:hover {
+  stroke-width: 2px;
+  transform: scale(1.04);
+}
+
+.index-module__VOMjFa__sideBarOptions > svg {
+  flex-shrink: 0;
+  height: 1.3em;
+}
+
+/*# sourceMappingURL=src_layouts_dashboardLayout_index_module_f005c149.css.map*/

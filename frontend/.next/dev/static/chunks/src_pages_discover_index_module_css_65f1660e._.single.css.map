@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/pages/discover/index.module.css"],"sourcesContent":[".allUserProfile{\n    max-width: 80%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    flex-direction: column;\n    gap: 1.2rem;\n}\n\n\n\n.userCard{\n    display: flex;\n    gap: 1.2rem;\n    padding: 1.3rem;\n    align-items: center;\n    cursor: pointer;\n    box-shadow: 10px 10px 10px 0px rgba(0, 0, 0,0.1);\n}\n\n.userCard_image{\n    width: 10%;\n    border-radius: 50%;\n\n}"],"names":[],"mappings":"AAAA;;;;;;;;;AAWA;;;;;;;;;AASA"}}]
+}

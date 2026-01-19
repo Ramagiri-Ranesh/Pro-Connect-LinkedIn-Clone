@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/ramagiriranesh/Sigma_new/Library%20Projects/Linkedin_Clone/frontend/src/pages/profile/index.jsx"],"sourcesContent":["import React from \"react\";\n\nexport default function ProfilePage() {\n  return <div>ProfilePage</div>;\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBAAO,qKAAC;kBAAI;;;;;;AACd"}}]
+}

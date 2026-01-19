@@ -1,0 +1,76 @@
+POST http://localhost:9080/register HTTP/1.1
+Content-Type: application/json
+
+{
+  "username": "Ganesh_God",
+  "password": "123456",
+  "email": "Ganesh@gmail.com",
+  "name": "Ganesh"
+}
+
+###
+
+POST http://localhost:9080/login HTTP/1.1
+Content-Type: application/json
+
+{
+  "email": "Ganesh@gmail.com",
+  "password": "123456"
+}
+
+###
+
+GET  http://localhost:9080/get_user_and_profile HTTP/1.1
+Content-Type: application/json
+
+{
+  "token": "e3999ddf178d3f79db3b52c27c0038fc7bcf12a3eed52ff21318d1ad909ae227"
+}
+
+###
+POST   http://localhost:9080/update_profile_data HTTP/1.1
+Content-Type: application/json
+
+{
+  "token": "f4daae79b09b12695d1affcba38619b1a8f311e26dc2748eea968594c65a4581",
+  "bio": "Hey i am Ranesh, From Hyderabad",
+  "currentPosition": "CTO",
+  "pastWork": [
+    {
+      "company": "Microsoft",
+      "position": "CTO",
+      "years": 2
+    }
+  ],
+  "education": [
+    {
+      "school": "IIT Bombay",
+      "degree": "B.tech",
+      "fieldOfStudy": "2015-2019"
+    }
+  ]
+}
+
+###
+
+GET  http://localhost:9080/user/get_all_users HTTP/1.1
+
+
+
+###
+GET http://localhost:9080/posts HTTP/1.1
+
+###
+POST http://localhost:9080/delete_post HTTP/1.1
+Content-Type: application/json
+
+{
+  "token": "0a0aae0ad11b94c3643de35910cf7f069589dafd812406f77c9f74e1c7105813",
+  "post_id":"695f1b3d385b0dc8dc246553"
+}
+
+###
+POST url HTTP/1.1
+Content-Type: : multipart/form-data 
+
+content
